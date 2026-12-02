@@ -1,0 +1,26 @@
+{
+  "name": "BO2K — Books Without Weight",
+  "short_name": "BO2K",
+  "description": "Free digital reading platform offering concise, chapter-by-chapter insights and core mental models for 41+ landmark books.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F5EE",
+  "theme_color": "#F8F5EE",
+  "icons": [
+    {
+      "src": "/assets/icons/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icons/bo2k-badge-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icons/bo2k-badge-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

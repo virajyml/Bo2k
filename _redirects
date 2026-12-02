@@ -1,0 +1,8 @@
+# Netlify Single Page Application (SPA) redirects
+# Real files (like /sitemap.xml, /robots.txt, /book/*/index.html) are served directly.
+# Aliases for legal & compliance pages
+/terms-and-conditions    /terms    301!
+/privacy-policy         /privacy  301!
+
+# Any other extensionless route falls back to /index.html with status 200.
+/*    /index.html   200

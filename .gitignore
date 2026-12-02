@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output (regenerated on Vercel via `npm run build`)
+dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.local
+.env.*.local

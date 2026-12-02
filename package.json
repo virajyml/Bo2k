@@ -1,0 +1,21 @@
+{
+  "name": "bo2k",
+  "version": "1.0.0",
+  "description": "BO2K — Modern mobile-first digital reading platform and editorial library",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build-static.js",
+    "test": "node --check server.js"
+  },
+  "keywords": [
+    "editorial",
+    "reading-platform",
+    "mobile-first",
+    "typography",
+    "archive"
+  ],
+  "author": "BO2K",
+  "license": "MIT"
+}

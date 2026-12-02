@@ -1,0 +1,57 @@
+# User-agent: *
+# Default rules for all web crawlers
+User-agent: *
+Allow: /
+Allow: /book/
+Allow: /assets/
+Allow: /styles/
+Allow: /src/
+
+# Explicit search engine and AI crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+# OpenAI Search Bot (ChatGPT Search) - explicitly allowed
+User-agent: OAI-SearchBot
+Allow: /
+
+# Perplexity AI search crawler - explicitly allowed
+User-agent: PerplexityBot
+Allow: /
+
+# Google extended and Gemini training/search crawlers - explicitly allowed
+User-agent: Google-Extended
+Allow: /
+
+# Applebot (Apple Intelligence & Siri web search)
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Claude / Anthropic search crawlers
+User-agent: Claude-Web
+Allow: /
+
+# Disallow crawling of internal app state and query URLs
+Disallow: /?*
+Disallow: /*?*search=*
+
+# Sitemaps
+Sitemap: https://bo2k.live/sitemap.xml
